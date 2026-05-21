@@ -62,3 +62,18 @@ const sumArray = (arr) => {
 };
 
 console.log(sumArray([1, 2, 3]));
+
+// 7. Find Maximum Number
+// Find the largest number in an array.
+//  Example: [10,5,20] → 20
+
+const maxNum = (arr) => {
+  let max = arr[0];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > max) {
+      max = arr[i];
+    }
+  }
+  return max;
+};
+console.log(maxNum([10, 20, 30]));
